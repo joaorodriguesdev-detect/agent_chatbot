@@ -12,7 +12,7 @@ if os.path.exists(venv_path) and venv_path not in sys.path:
     sys.path.insert(0, venv_path)
 
 
-os.environ["GEMINI_API_KEY"] = "AIzaSyAR2yfeblDvZDf_kmnnwzOiru1jW86GPC8"
+os.environ["GEMINI_API_KEY"] = ""
 
 #  modelo local (  llama )
 
